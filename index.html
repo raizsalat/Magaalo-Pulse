@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MagaaloPulse | Your City, Your Voice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>MagaaloPulse</h2>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#reports">Reports</a></li>
+                <li><a href="#report">Report Problem</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section id="home">
+
+            <div class="hero-content">
+
+                <p>WELCOME TO MAGAALOPULSE</p>
+
+                <h1>Your City.<br>Your Voice.</h1>
+
+                <p>
+                    Ka qeyb qaado hagaajinta magaaladaada. <br>
+                    Soo gudbi dhibaatooyinka deegaankaada,Wacyi galin samee,Kana mid noqo isbaddelada.
+                </p>
+
+                <!-- Buttons -->
+                <a href="#report">Soo gudbi dhibaato</a>
+
+                <a href="#reports">Eeg warbixinadii hore</a>
+
+            </div>
+
+            <!-- Hero Image -->
+            <div class="hero-image">
+
+                <img src="IMG/somali.jpg" alt="Soomaali">
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS SECTION -->
+        <section id="statistics">
+
+            <h2>Waxqabadkeenna bulshada</h2>
+
+            <div class="statistics-container">
+                <article>
+                    <h3>120+</h3>
+                    <p>Warbixinada Guud </p>
+                </article>
+                <article>
+                    <h3>45+</h3>
+                    <p>Dhibaatooyinka la xaliyay</p>
+                </article>
+                <article>
+                    <h3>30+</h3>
+                    <p>Dhibatoyinka aan la xalinin</p>
+                </article>
+                <article>
+                    <h3>200+</h3>
+                    <p>Bulshada ka qeyb qaadatay</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORT FORM SECTION -->
+        <section id="report">
+
+            <h2>Soo gudbi dhibaatada deegaankaada.</h2>
+
+            <p>
+                Ma aragtaday dhibaato deegaankada ka jirto?. Nala wadaag
+            </p>
+
+            <!-- Report Form -->
+            <form id="report-form">
+
+                <div>
+                    <label for="problem-title">Nooca dhibaatada</label>
+
+                    <input type="text" id="problem-title" name="problem-title"
+                        placeholder="Gali dhibaatada aad aragtaday ama ku heesato.">
+                </div>
+
+                <div>
+                    <label for="category">Dooro dhibaatada</label>
+
+                    <select id="category" name="category">
+
+                        <option value="">Dhibaatooyinka</option>
+
+                        <option value="roads">Waddo</option>
+
+                        <option value="water">Biyo</option>
+
+                        <option value="waste">Qashin</option>
+
+                        <option value="electricity">Koronto</option>
+
+                        <option value="safety">Amni daro</option>
+
+                        <option value="other">Wax kale</option>
+
+                    </select>
+                </div>
+
+
+                <div>
+                    <label for="location">Goobta</label>
+
+                    <input type="text" id="location" name="location" placeholder="Gali goobta magaceeda ">
+                </div>
+
+
+                <div>
+                    <label for="description">Qor faahfaahin</label>
+
+                    <textarea id="description" name="description" rows="5"
+                        placeholder="Faahfaahin ka qor waxaad aragtaday.."></textarea>
+                </div>
+
+
+                <div>
+                    <label for="problem-image">Sawir kaso qaad goobta dhibaatada</label>
+
+                    <input type="file" id="problem-image" name="problem-image" accept="image/*">
+                </div>
+
+
+                <button type="submit">Dir warbixinta</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- LATEST REPORTS SECTION -->
+        <section id="reports">
+
+            <h2>Warbixinnadii ugu dambeeyay ee bulshada</h2>
+
+            <div class="reports-search">
+                <input type="search" id="search-reports" placeholder="Raadi nooca dhibaatada...">
+            </div>
+
+
+            <div class="reports-filter">
+
+                <select id="category-filter">
+
+                    <option value="">Dhibaatooyinka</option>
+
+                    <option value="roads">Waddo</option>
+
+                    <option value="water">Biyo</option>
+
+                    <option value="waste">Qashin</option>
+
+                    <option value="electricity">Koronto</option>
+
+                    <option value="safety">Amni daro</option>
+
+                    <option value="other">Wax kale</option>
+                </select>
+
+            </div>
+
+            <p>Dhibaatooyinka ay dadka soo gudbiyeen.</p>
+
+
+            <!-- Reports Container -->
+            <div class="reports-container">
+
+
+                <!-- Report Card 1 -->
+                <article class="report-card">
+
+                    <img src="IMG/wado.jpg" alt="Waddo Burbursan">
+
+                    <h3>Waddo Burbursan</h3>
+
+                    <p>Qeybta: Waddo</p>
+
+                    <p>Goobta: Xafada calanley ee magalada kismayo</p>
+
+                    <p>
+                        Waddada ayaa burbursan, waxeyna ubaahan tahay dayactir
+                    </p>
+
+                    <p>Xaaladda: Wali wax lagama qabanin</p>
+
+                </article>
+
+
+                <!-- Report Card 2 -->
+                <article class="report-card">
+
+                    <img src="IMG/Qashin.jpg" alt="Qashin">
+
+                    <h3>Dhibaato Qashin</h3>
+
+                    <p>Qeybta: Qashin</p>
+
+                    <p>Goobta: Xaafada waabari ee magaalada Muqdisho</p>
+
+                    <p>
+                        Qashin badan ayaa ku ururaya agagaarka wadooyinka iyo xaafadaha,waxeyna u baahanyihiin in la
+                        nadiifiyo
+                    </p>
+
+                    <p>Xaalada: Howsha wey socotaa</p>
+
+                </article>
+
+
+                <!-- Report Card 3 -->
+                <article class="report-card">
+
+                    <img src="IMG/Biyo.jpg" alt="Biyo">
+
+                    <h3>Biyo La'aan</h3>
+
+                    <p>Qeybta: Biyaha</p>
+
+                    <p>Goobta: Xaafada Oktoobar ee magaalada Hargesa</p>
+
+                    <p>
+                        Dadka deegaanka ayaa la kulmaya biyo yari.
+                    </p>
+
+                    <p>Xaaladda: Waa la xalliyey</p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS SECTION  -->
+        <section id="how-it-works">
+
+            <h2>Sidee MagaaloPulse Ushaqeesa</h2>
+
+            <div class="steps-container">
+
+
+                <!-- Step 1 -->
+                <article>
+
+                    <h3>1. Ogow</h3>
+
+                    <p>
+                        Ogow dhibaato saamayn ku leh deegaankaaga.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 2 -->
+                <article>
+
+                    <h3>2. Soo gudbi</h3>
+
+                    <p>
+                        Soo gudbi dhibaatada iyo faahfaahinta goobta
+                    </p>
+
+                </article>
+
+
+                <!-- Step 3 -->
+                <article>
+
+                    <h3>3. La soco</h3>
+
+                    <p>
+                        La soco warbixinada si aad u ogaato dhibaatoyinka la xaliyay iyo kuwa dhimman.
+                    </p>
+
+                </article>
+
+
+                <!-- Step 4 -->
+                <article>
+
+                    <h3>4. Wadajir</h3>
+
+                    <p>
+                        "Gacmo wada jir ayeey wax ku qabtaan" <br>
+                        Gacmaha aan is qabsano aan ka hortagno dhibaato walbo oo dalkeena heesato.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!--  ABOUT SECTION  -->
+        <section id="about">
+
+            <h2>KU Saabsan MagaaloPulse</h2>
+
+            <p>
+                MagaaloPulse waa madal dijitaal ah oo bulshada ku saleysan, loona sameeyay inay dadka ku xirto
+                dhibaatooyinka saameeya magaalooyinkooda.
+            </p>
+
+            <p>
+                Hadafkeennu waa inaan dhiirrigelinno ka-qaybgalka bulshada, kor u qaadno wacyigelinta, isla markaana
+                taageerno horumarinta iyo tayeynta adeegyada magaalooyinka.
+            </p>
+            <p>
+                MagaaloPulse kaliya kuma koobno halmagaalo oo kaliya, waxey udhaxeesa magaalo kasta oo ka tirsan 18
+                gobol
+                ee soomaliya.
+            </p>
+
+        </section>
+    </main>
+
+
+    <!-- FOOTER  -->
+    <footer>
+
+        <h2>MagaaloPulse</h2>
+
+        <p>Your City. Your Voice.</p>
+
+        <p>
+            Maanta Dhis Deegaankaada,Barina Ubadkaada Ha Ku Raaxeesto.
+        </p>
+
+        <p>&copy; 2026 MagaaloPulse. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
