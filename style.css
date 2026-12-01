@@ -1,3 +1,11 @@
+/* Soo dejinta Font-ka Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --steel-azure: #064789ff;
+    --rich-cerulean: #427aa1ff;
+    --alice-blue: #ebf2faff;
+}
 
 /* =========================
    1. GLOBAL SETTINGS
@@ -14,9 +22,9 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f7f9f8;
-    color: #1e293b;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fbff;
+    color: #0b2545;
     line-height: 1.6;
 }
 
@@ -50,14 +58,14 @@ header {
     justify-content: space-between;
     gap: 25px;
     background-color: #ffffff;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 3px 15px rgba(6, 71, 137, 0.06);
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
 .logo h2 {
-    color: #0f766e;
+    color: var(--steel-azure);
     font-size: 27px;
     font-weight: 800;
 }
@@ -72,12 +80,12 @@ nav ul {
 nav ul li a {
     font-size: 15px;
     font-weight: 600;
-    color: #334155;
+    color: #1d3557;
     transition: 0.3s;
 }
 
 nav ul li a:hover {
-    color: #0f766e;
+    color: var(--steel-azure);
 }
 
 
@@ -92,18 +100,18 @@ nav ul li a:hover {
 }
 
 .language button {
-    border: 1px solid #e2e8f0;
+    border: 1px solid #cbd9e8;
     background-color: #ffffff;
     padding: 8px 12px;
     border-radius: 8px;
     cursor: pointer;
     font-weight: 600;
-    color: #334155;
+    color: #1d3557;
     transition: 0.3s;
 }
 
 .language button:hover {
-    background-color: #0f766e;
+    background-color: var(--steel-azure);
     color: #ffffff;
 }
 
@@ -119,7 +127,7 @@ nav ul li a:hover {
     gap: 50px;
     padding: 80px 8%;
     min-height: 550px;
-    background-color: #ecfdf5;
+    background-color: var(--alice-blue);
 }
 
 .hero-content {
@@ -127,7 +135,7 @@ nav ul li a:hover {
 }
 
 .hero-content > p:first-child {
-    color: #0f766e;
+    color: var(--rich-cerulean);
     font-weight: 700;
     letter-spacing: 2px;
     font-size: 14px;
@@ -137,7 +145,7 @@ nav ul li a:hover {
 .hero-content h1 {
     font-size: 65px;
     line-height: 1.1;
-    color: #0f172a;
+    color: var(--steel-azure);
     margin-bottom: 25px;
 }
 
@@ -147,7 +155,7 @@ nav ul li a:hover {
 
 .hero-content p:nth-of-type(2) {
     font-size: 17px;
-    color: #475569;
+    color: #334e68;
     max-width: 500px;
     margin-bottom: 35px;
 }
@@ -163,23 +171,23 @@ nav ul li a:hover {
 }
 
 .hero-content a:first-of-type {
-    background-color: #0f766e;
+    background-color: var(--steel-azure);
     color: #ffffff;
 }
 
 .hero-content a:first-of-type:hover {
-    background-color: #115e59;
+    background-color: var(--rich-cerulean);
     transform: translateY(-3px);
 }
 
 .hero-content a:last-of-type {
-    border: 1px solid #0f766e;
-    color: #0f766e;
+    border: 1px solid var(--steel-azure);
+    color: var(--steel-azure);
     background-color: transparent;
 }
 
 .hero-content a:last-of-type:hover {
-    background-color: #0f766e;
+    background-color: var(--steel-azure);
     color: #ffffff;
 }
 
@@ -192,7 +200,7 @@ nav ul li a:hover {
     height: 420px;
     object-fit: cover;
     border-radius: 25px;
-    box-shadow: 0 20px 40px rgba(15, 118, 110, 0.15);
+    box-shadow: 0 20px 40px rgba(6, 71, 137, 0.18);
 }
 
 
@@ -208,7 +216,7 @@ nav ul li a:hover {
 #statistics h2 {
     font-size: 32px;
     margin-bottom: 40px;
-    color: #0f172a;
+    color: var(--steel-azure);
 }
 
 .statistics-container {
@@ -221,23 +229,23 @@ nav ul li a:hover {
     background-color: #ffffff;
     padding: 30px 20px;
     border-radius: 15px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #d5e3f2;
     transition: 0.3s;
 }
 
 .statistics-container article:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 10px 25px rgba(6, 71, 137, 0.08);
 }
 
 .statistics-container article h3 {
     font-size: 35px;
-    color: #0f766e;
+    color: var(--steel-azure);
     margin-bottom: 10px;
 }
 
 .statistics-container article p {
-    color: #64748b;
+    color: var(--rich-cerulean);
     font-weight: 500;
 }
 
@@ -248,19 +256,19 @@ nav ul li a:hover {
 
 #report {
     padding: 80px 8%;
-    background-color: #ecfdf5;
+    background-color: var(--alice-blue);
 }
 
 #report h2 {
     text-align: center;
     font-size: 32px;
-    color: #0f172a;
+    color: var(--steel-azure);
     margin-bottom: 10px;
 }
 
 #report > p {
     text-align: center;
-    color: #64748b;
+    color: var(--rich-cerulean);
     margin-bottom: 35px;
 }
 
@@ -270,7 +278,7 @@ nav ul li a:hover {
     padding: 35px;
     background-color: #ffffff;
     border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 10px 30px rgba(6, 71, 137, 0.07);
 }
 
 #report form div {
@@ -280,7 +288,7 @@ nav ul li a:hover {
 #report form label {
     display: block;
     font-weight: 600;
-    color: #334155;
+    color: #1d3557;
     margin-bottom: 8px;
 }
 
@@ -289,19 +297,19 @@ nav ul li a:hover {
 #report form textarea {
     width: 100%;
     padding: 13px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #c3d5e8;
     border-radius: 8px;
     outline: none;
     background-color: #ffffff;
-    color: #334155;
+    color: #1d3557;
     transition: 0.3s;
 }
 
 #report form input:focus,
 #report form select:focus,
 #report form textarea:focus {
-    border-color: #0f766e;
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+    border-color: var(--steel-azure);
+    box-shadow: 0 0 0 3px rgba(66, 122, 161, 0.18);
 }
 
 #report form textarea {
@@ -309,13 +317,13 @@ nav ul li a:hover {
 }
 
 #report form input[type="file"] {
-    background-color: #f8fafc;
+    background-color: var(--alice-blue);
 }
 
 #report form button {
     width: 100%;
     padding: 14px;
-    background-color: #0f766e;
+    background-color: var(--steel-azure);
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -325,7 +333,7 @@ nav ul li a:hover {
 }
 
 #report form button:hover {
-    background-color: #115e59;
+    background-color: var(--rich-cerulean);
     transform: translateY(-2px);
 }
 
@@ -341,13 +349,13 @@ nav ul li a:hover {
 #reports h2 {
     text-align: center;
     font-size: 32px;
-    color: #0f172a;
+    color: var(--steel-azure);
     margin-bottom: 10px;
 }
 
 #reports > p {
     text-align: center;
-    color: #64748b;
+    color: var(--rich-cerulean);
     margin-bottom: 40px;
 }
 
@@ -361,13 +369,13 @@ nav ul li a:hover {
     background-color: #ffffff;
     border-radius: 16px;
     overflow: hidden;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #d5e3f2;
     transition: 0.3s;
 }
 
 .report-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+    box-shadow: 0 12px 30px rgba(6, 71, 137, 0.1);
 }
 
 .report-card img {
@@ -378,14 +386,14 @@ nav ul li a:hover {
 
 .report-card h3 {
     font-size: 22px;
-    color: #0f172a;
+    color: var(--steel-azure);
     padding: 20px 20px 10px;
 }
 
 .report-card p {
     padding: 0 20px;
     margin-bottom: 10px;
-    color: #64748b;
+    color: #486581;
     font-size: 14px;
 }
 
@@ -393,8 +401,8 @@ nav ul li a:hover {
     margin: 15px 20px 20px;
     padding: 8px 12px;
     display: inline-block;
-    background-color: #fef3c7;
-    color: #92400e;
+    background-color: var(--alice-blue);
+    color: var(--steel-azure);
     border-radius: 20px;
     font-weight: 600;
 }
@@ -406,13 +414,13 @@ nav ul li a:hover {
 
 #how-it-works {
     padding: 80px 8%;
-    background-color: #ecfdf5;
+    background-color: var(--alice-blue);
 }
 
 #how-it-works h2 {
     text-align: center;
     font-size: 32px;
-    color: #0f172a;
+    color: var(--steel-azure);
     margin-bottom: 40px;
 }
 
@@ -426,23 +434,23 @@ nav ul li a:hover {
     padding: 30px 25px;
     background-color: #ffffff;
     border-radius: 15px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #d5e3f2;
     transition: 0.3s;
 }
 
 .steps-container article:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 10px 25px rgba(6, 71, 137, 0.08);
 }
 
 .steps-container article h3 {
-    color: #0f766e;
+    color: var(--rich-cerulean);
     font-size: 22px;
     margin-bottom: 15px;
 }
 
 .steps-container article p {
-    color: #64748b;
+    color: #486581;
 }
 
 
@@ -458,14 +466,14 @@ nav ul li a:hover {
 
 #about h2 {
     font-size: 32px;
-    color: #0f172a;
+    color: var(--steel-azure);
     margin-bottom: 25px;
 }
 
 #about p {
     max-width: 800px;
     margin: 0 auto 20px;
-    color: #64748b;
+    color: #486581;
     font-size: 17px;
 }
 
@@ -477,18 +485,18 @@ nav ul li a:hover {
 footer {
     padding: 50px 8%;
     text-align: center;
-    background-color: #0f172a;
+    background-color: var(--steel-azure);
     color: #ffffff;
 }
 
 footer h2 {
-    color: #5eead4;
+    color: var(--alice-blue);
     font-size: 27px;
     margin-bottom: 10px;
 }
 
 footer p {
-    color: #cbd5e1;
+    color: #d9e6f2;
     margin-bottom: 10px;
 }
 
@@ -615,7 +623,7 @@ footer p {
 }
 
 .user-report img {
-    background-color: #e2e8f0;
+    background-color: var(--alice-blue);
 }
 
 @keyframes reportAppear {
@@ -645,7 +653,7 @@ footer p {
 .reports-search input {
     width: 100%;
     padding: 15px 20px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #c3d5e8;
     border-radius: 10px;
     outline: none;
     font-size: 16px;
@@ -653,8 +661,8 @@ footer p {
 }
 
 .reports-search input:focus {
-    border-color: #16a085;
-    box-shadow: 0 0 0 3px rgba(22, 160, 133, 0.12);
+    border-color: var(--rich-cerulean);
+    box-shadow: 0 0 0 3px rgba(66, 122, 161, 0.15);
 }
 
 /* =========================
@@ -670,7 +678,7 @@ footer p {
 .reports-filter select {
     width: 100%;
     padding: 15px 20px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #c3d5e8;
     border-radius: 10px;
     background-color: white;
     font-size: 16px;
@@ -680,8 +688,8 @@ footer p {
 }
 
 .reports-filter select:focus {
-    border-color: #16a085;
-    box-shadow: 0 0 0 3px rgba(22, 160, 133, 0.12);
+    border-color: var(--rich-cerulean);
+    box-shadow: 0 0 0 3px rgba(66, 122, 161, 0.15);
 }
 
 /* =========================
@@ -690,14 +698,14 @@ footer p {
 
 .report-status {
     font-weight: 600;
-    color: #16a085;
+    color: var(--rich-cerulean);
 }
 
 .status-select {
     width: 100%;
     padding: 10px;
     margin-top: 10px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #c3d5e8;
     border-radius: 8px;
     background-color: white;
     font-size: 14px;
@@ -706,5 +714,5 @@ footer p {
 }
 
 .status-select:focus {
-    border-color: #16a085;
+    border-color: var(--rich-cerulean);
 }
